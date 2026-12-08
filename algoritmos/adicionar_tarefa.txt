@@ -1,1 +1,16 @@
+Algoritmo "AdicionarTarefas"
 
+Var
+    nometarefa: caractere
+
+Início
+    Escrever("Digite o nome da tarefa:")
+    Ler(nometarefa)
+
+    Se nometarefa = "" Então
+        Escrever("Erro: nome da tarefa invalido!")
+    Senão
+        Escrever("Tarefa adicionada!")
+    FimSe
+
+FimAlgoritmo
