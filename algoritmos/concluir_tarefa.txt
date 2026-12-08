@@ -9,8 +9,10 @@ Início
 
     Para cada tarefa na lista Faça
         Se tarefa = nometarefa Então
+            tarefa.estado <- "Concluída"
             Escrever("Tarefa concluída!")
         FimSe
     FimPara
 
 FimAlgoritmo
+
